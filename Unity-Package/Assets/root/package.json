@@ -1,0 +1,19 @@
+{
+    "name": "top.kircute.convex.robowar",
+    "displayName": "Convex: Robowar",
+    "author": {
+        "name": "KirCute",
+        "url": "https://github.com/KirCute"
+    },
+    "keywords": [
+        "math",
+        "physics",
+        "utility",
+        "pure-csharp"
+    ],
+    "version": "0.0.1",
+    "unity": "2022.3",
+    "description": "A Burst-friendly collision detection library with no dependency on a specific fixed-point library, developed specifically for Army: Robowar2.",
+    "license": "LicenseRef-MITNC-1.1",
+    "dependencies": {}
+}
